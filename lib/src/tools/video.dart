@@ -33,7 +33,7 @@ int even(num v, {int max = 1920}) {
   return (w: even(w * s, max: maxSide), h: even(h * s, max: maxSide));
 }
 
-String mbOf(int bytes) => '${(bytes / 1024 / 1024).toStringAsFixed(1)} MB';
+String mbOf(int bytes) => '${(bytes / 1024 / 1024).toStringAsFixed(1).dec} MB';
 
 /// Seçilen videonun önizlemesi.
 class VideoPreview extends StatefulWidget {
@@ -527,7 +527,7 @@ class _SlideshowState extends State<SlideshowTool> {
         min: 0.5,
         max: 8,
         divisions: 15,
-        format: (v) => '${v.toStringAsFixed(1)} s',
+        format: (v) => '${v.toStringAsFixed(1).dec} s',
         onChanged: (v) => setState(() => _sec = v),
       ),
       Choice<String>(

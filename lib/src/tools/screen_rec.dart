@@ -286,7 +286,7 @@ class _ScreenRecState extends State<ScreenRecorderTool> {
             child: ListTile(
               leading: IconButton(icon: const Icon(Icons.play_circle_rounded), onPressed: () => _play(f)),
               title: Text(f.split('/').last, maxLines: 1, overflow: TextOverflow.ellipsis),
-              subtitle: Text('${((_sizes[f] ?? 0) / 1024 / 1024).toStringAsFixed(1)} MB'),
+              subtitle: Text('${((_sizes[f] ?? 0) / 1024 / 1024).toStringAsFixed(1).dec} MB'),
               trailing: PopupMenuButton<int>(
                 onSelected: (i) async {
                   if (i == 0) {

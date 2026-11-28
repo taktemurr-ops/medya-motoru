@@ -373,7 +373,7 @@ class _IdPhotoState extends State<IdPhotoTool> {
           value: _zoom,
           min: 0.3,
           max: 8,
-          format: (v) => '${v.toStringAsFixed(1)}×',
+          format: (v) => '${v.toStringAsFixed(1).dec}×',
           onChanged: (v) => setState(() => _zoom = v),
         ),
         SwitchListTile(

@@ -483,7 +483,7 @@ class _SynthState extends State<SynthTool> {
         value: v,
         min: min,
         max: max,
-        format: fmt ?? ((x) => x.toStringAsFixed(2)),
+        format: fmt ?? ((x) => x.toStringAsFixed(2).dec),
         onChanged: (x) => setState(() => f(x)),
         onChangeEnd: (_) => _invalidate(),
       );

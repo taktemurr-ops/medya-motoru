@@ -153,7 +153,7 @@ class _VideoPlayerToolState extends State<VideoPlayerTool> {
                   leading: const Icon(Icons.movie_rounded),
                   title: Text(_items[i].name, maxLines: 2, overflow: TextOverflow.ellipsis),
                   subtitle: Text([
-                    if (_items[i].size > 0) '${(_items[i].size / 1024 / 1024).toStringAsFixed(1)} MB',
+                    if (_items[i].size > 0) '${(_items[i].size / 1024 / 1024).toStringAsFixed(1).dec} MB',
                     if (_resume[_items[i].key] != null)
                       '${L(t, 'resume_at')} ${fmtTime(Duration(milliseconds: _resume[_items[i].key]!))}',
                   ].join(' · ')),
@@ -622,7 +622,7 @@ class _PlayerPageState extends State<_PlayerPage> {
                       icon: const Icon(Icons.fast_rewind_rounded, size: 18),
                       onPressed: () => setState(() => _subOffset -= const Duration(milliseconds: 500)),
                     ),
-                    Text('${(_subOffset.inMilliseconds / 1000).toStringAsFixed(1)} s'),
+                    Text('${(_subOffset.inMilliseconds / 1000).toStringAsFixed(1).dec} s'),
                     IconButton(
                       tooltip: L(t, 'subs_later'),
                       icon: const Icon(Icons.fast_forward_rounded, size: 18),

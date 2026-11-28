@@ -505,7 +505,7 @@ class _CompressState extends State<CompressTool> {
   ToolContext get t => widget.t;
   static const int _freeLimit = 10;
 
-  String _mb(int b) => '${(b / 1024 / 1024).toStringAsFixed(2)} MB';
+  String _mb(int b) => '${(b / 1024 / 1024).toStringAsFixed(2).dec} MB';
 
   Future<void> _pick() async {
     final ps = await MediaPick.images();

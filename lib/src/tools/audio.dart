@@ -985,7 +985,7 @@ class _VolumeBoosterState extends State<VolumeBoosterTool> with _AudioLoading {
         PickPrompt(label: L(t, 'pick_audio'), icon: Icons.volume_up_rounded, onTap: busy ? null : pickAudio)
       else ...[
         WaveView(peaks(p, 160)),
-        AppResult(label: L(t, 'level'), value: '${(20 * math.log(math.max(1e-6, peakOf(p))) / math.ln10).toStringAsFixed(1)} dBFS', lang: t.lang),
+        AppResult(label: L(t, 'level'), value: '${(20 * math.log(math.max(1e-6, peakOf(p))) / math.ln10).toStringAsFixed(1).dec} dBFS', lang: t.lang),
       ],
       SliderRow(
         label: L(t, 'gain'),
