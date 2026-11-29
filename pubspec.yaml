@@ -36,7 +36,7 @@ dependencies:
   path_provider: ^2.1.4
   pdf: ^3.11.1
   record: ">=5.2.0 <7.0.0"
-  share_plus: ^10.1.4
+  share_plus: '>=11.0.0 <13.0.0'
   video_player: ^2.9.2
   web: ^1.1.0
   # whisper.cpp (MIT) – otomatik altyazı; model ilk kullanımda indirilir.

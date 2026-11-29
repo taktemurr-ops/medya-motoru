@@ -56,7 +56,7 @@ class MediaFiles {
 
   static Future<bool> sharePath(String path, String mime) async {
     try {
-      final r = await Share.shareXFiles([XFile(path, mimeType: mime)]);
+      final r = await SharePlus.instance.share(ShareParams(files: [XFile(path, mimeType: mime)]));
       return r.status != ShareResultStatus.unavailable;
     } catch (_) {
       return false;
