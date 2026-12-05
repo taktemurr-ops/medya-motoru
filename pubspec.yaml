@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 425979e223c46ac6a4411b45c4f684ea2d968a79
+      ref: d44af60e542b36004720b309fbd8af8f5f621f77
   audioplayers: ^6.5.0
   camera: ^0.12.0
   cross_file: ^0.3.4
